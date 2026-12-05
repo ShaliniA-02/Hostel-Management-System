@@ -124,3 +124,8 @@ Deployed Website: [hostel-management-system-sb.up.railway.app](https://hostel-ma
 <img width="1822" height="928" alt="sb10" src="https://github.com/user-attachments/assets/a48dddec-81d9-423a-a8ae-96f5835949b0" />
 <img width="1920" height="1031" alt="sb11" src="https://github.com/user-attachments/assets/fca85eb9-2544-47bb-8fbc-367514b85ba6" />
 <img width="1920" height="1014" alt="sb12" src="https://github.com/user-attachments/assets/88c904be-b179-452a-a14f-9ff0c79ed631" />
+
+## Author
+
+**Name:**  A Shalini  
+**USN:**   4AL24CS002
