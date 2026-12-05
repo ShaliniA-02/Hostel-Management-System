@@ -93,7 +93,7 @@ The system manages the following information:
 
 ## Live Demo
 
-Deployed Website: hostel-management-system-production-f3d5a7d0.up.railway.app
+Deployed Website: [hostel-management-system-production-f3d5a7d0.up.railway.app](https://hostel-management-system-production-f3d5a7d0.up.railway.app/dashboard)
 
 # Screenshots
 
@@ -116,7 +116,7 @@ Deployed Website: hostel-management-system-production-f3d5a7d0.up.railway.app
 <img width="1774" height="947" alt="sb15" src="https://github.com/user-attachments/assets/4eeba9a7-7906-4d42-9d6f-6e8c021ac202" />
 <img width="1781" height="946" alt="sb16" src="https://github.com/user-attachments/assets/1efb0ca5-c04f-4866-aa0d-60121a72de3f" />
 
-# Report
+# Reports
 <img width="1778" height="938" alt="sb6" src="https://github.com/user-attachments/assets/c651e46a-d7db-4684-9eb8-2c718d71831b" />
 <img width="1880" height="1016" alt="sb7" src="https://github.com/user-attachments/assets/7a8475de-d114-4ab0-8c62-1dfdafed6f77" />
 <img width="1822" height="934" alt="sb8" src="https://github.com/user-attachments/assets/aa69d599-b69d-4701-85bf-2f3969aa1349" />
