@@ -93,7 +93,7 @@ The system manages the following information:
 
 ## Live Demo
 
-Deployed Website: [hostel-management-system-production-f3d5a7d0.up.railway.app](https://hostel-management-system-production-f3d5a7d0.up.railway.app/dashboard)
+Deployed Website: https://hostel-management-system-sb.up.railway.app/dashboard
 
 # Screenshots
 
